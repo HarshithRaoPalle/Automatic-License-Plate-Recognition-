@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['number_plate']
+
+roboflow:
+  workspace: yolox-qcftu
+  project: indian-number-plate-keeo5
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolox-qcftu/indian-number-plate-keeo5/dataset/2

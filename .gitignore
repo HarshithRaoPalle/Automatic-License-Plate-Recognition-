@@ -1,0 +1,32 @@
+# Virtual Environment
+
+environment/
+venv/
+env/
+
+# Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.cache/
+
+# YAML cache
+
+*.yml.cache
+*.yaml.cache
+
+# Logs
+
+*.log
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
